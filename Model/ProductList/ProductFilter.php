@@ -27,10 +27,14 @@ class ProductFilter
      * @var int[]
      */
     private $supportedProducts = [
-        21, 31, 41, 197, 198, 199, 282, 290, 1022, 1027, 1029, 1032, 1037, 1039, 1042, 1047, 1049, 10051, 10071,
-        10091, 10246, 10247, 10248, 10249, 10250, 10251, 10252, 10253, 10254, 10255, 10256, 10257, 10258, 10259,
-        10260, 10261, 10270, 10271, 10272, 10273, 10280, 10281, 10282, 10283, 10284, 10285, 10286, 10287, 10292,
-        10293, 11056, 11076, 11096
+        // national: large and maxi letter, goods shipment up to 1000 g and 2000 g
+        21, 31, 290, 331,
+        // national: registered mail (drop-off, signature, return receipt)
+        1022, 1027, 1028, 1032, 1037, 1038,
+        // international: medium and large letter, registered
+        10051, 10071, 11056, 11076,
+        // PPL 60 only (until 31.12.2026): maxi letter with surcharge, international maxi letter up to 2000 g
+        41, 1042, 1047, 10091, 11096,
     ];
 
     /**
