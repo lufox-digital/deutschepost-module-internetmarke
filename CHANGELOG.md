@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Added
+
+- Offer the Deutsche Post products Warensendung 2.000, Großbrief Integral + Einschreiben + Rückschein and
+  Maxibrief Integral + Einschreiben + Rückschein.
+
 ### Fixed
 
 - The track title now names the purchased product when a label is created after the cut-off time on the
