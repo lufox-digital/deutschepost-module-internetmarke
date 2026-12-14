@@ -109,21 +109,19 @@ class AddShippingProductOptionsProcessor implements ShippingOptionsProcessorInte
 
         $selectedPaketOnlyServices = array_filter(
             $this->selectionManager->load((int) $shipment->getShippingAddressId()),
-            static function (SelectionInterface $selection) {
-                return in_array(
-                    $selection->getShippingOptionCode(),
-                    [
-                        ServiceCodes::SERVICE_OPTION_PREFERRED_DAY,
-                        ServiceCodes::SERVICE_OPTION_DROPOFF_DELIVERY,
-                        ServiceCodes::SERVICE_OPTION_NEIGHBOR_DELIVERY,
-                        ServiceCodes::SERVICE_OPTION_NO_NEIGHBOR_DELIVERY,
-                        ServiceCodes::SERVICE_OPTION_DELIVERY_TYPE,
-                        CoreCodes::SERVICE_OPTION_DELIVERY_LOCATION,
-                        CoreCodes::SERVICE_OPTION_CASH_ON_DELIVERY,
-                    ],
-                    true
-                );
-            }
+            static fn(SelectionInterface $selection) => in_array(
+                $selection->getShippingOptionCode(),
+                [
+                    ServiceCodes::SERVICE_OPTION_PREFERRED_DAY,
+                    ServiceCodes::SERVICE_OPTION_DROPOFF_DELIVERY,
+                    ServiceCodes::SERVICE_OPTION_NEIGHBOR_DELIVERY,
+                    ServiceCodes::SERVICE_OPTION_NO_NEIGHBOR_DELIVERY,
+                    ServiceCodes::SERVICE_OPTION_DELIVERY_TYPE,
+                    CoreCodes::SERVICE_OPTION_DELIVERY_LOCATION,
+                    CoreCodes::SERVICE_OPTION_CASH_ON_DELIVERY,
+                ],
+                true
+            )
         );
 
         if (!empty($selectedPaketOnlyServices)) {

@@ -68,7 +68,7 @@ class ProductFilterTest extends TestCase
             61,
             new \DateTime('2027-01-01'),
             null,
-            array_map(fn (int $pplId) => $this->createProduct($pplId), $pplIds)
+            array_map($this->createProduct(...), $pplIds)
         );
 
         $filtered = (new ProductFilter())->filter([$productList]);

@@ -39,6 +39,6 @@
     },
     "require-dev": {
         "nyholm/psr7": "^1.5.0",
-        "phpunit/phpunit": "^10.5.0"
+        "phpunit/phpunit": "^10.5.0 || ^12.0"
     }
 }
