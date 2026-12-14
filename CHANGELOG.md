@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Offer the Deutsche Post products Warensendung 2.000, Großbrief Integral + Einschreiben + Rückschein and
   Maxibrief Integral + Einschreiben + Rückschein.
 
+### Changed
+
+- Lufox Digital GmbH is named as author and support contact. The module configuration links the support portal at
+  https://dhl.support.lufox.de/ and the email address dhl.support@lufox.de.
+
 ### Fixed
 
 - The track title now names the purchased product when a label is created after the cut-off time on the
@@ -32,7 +37,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## 2.9.0
 
-Compatibility release for the netresearch shipping framework 5.0.0
+Compatibility release for the shipping framework `netresearch/module-shipping-core` 5.0.0
 (server-locked shipping option inputs). No functional changes.
 
 ## 2.8.0
