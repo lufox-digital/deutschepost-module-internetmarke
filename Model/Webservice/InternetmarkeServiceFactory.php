@@ -32,15 +32,13 @@ class InternetmarkeServiceFactory implements InternetmarkeServiceFactoryInterfac
 
     private function getSdkFactory(): ServiceFactoryInterface
     {
-        if ($this->sdkFactory === null) {
-            $this->sdkFactory = new ServiceFactory(
-                self::API_CLIENT_ID,
-                self::API_CLIENT_SECRET,
-                $this->config->getAccountEmail(),
-                $this->config->getAccountPassword(),
-                $this->logger,
-            );
-        }
+        $this->sdkFactory ??= new ServiceFactory(
+            self::API_CLIENT_ID,
+            self::API_CLIENT_SECRET,
+            $this->config->getAccountEmail(),
+            $this->config->getAccountPassword(),
+            $this->logger,
+        );
 
         return $this->sdkFactory;
     }

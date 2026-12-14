@@ -44,19 +44,15 @@ class ProductFilter
     public function filter(array $productLists): array
     {
         return array_map(
-            function (SalesProductListInterface $productList) {
-                return new SalesProductList(
-                    $productList->getId(),
-                    $productList->getValidFrom(),
-                    $productList->getValidTo(),
-                    array_filter(
-                        $productList->getProducts(),
-                        function (SalesProductInterface $salesProduct) {
-                            return in_array((int) $salesProduct->getPPLId(), $this->supportedProducts);
-                        }
-                    )
-                );
-            },
+            fn(SalesProductListInterface $productList) => new SalesProductList(
+                $productList->getId(),
+                $productList->getValidFrom(),
+                $productList->getValidTo(),
+                array_filter(
+                    $productList->getProducts(),
+                    fn(SalesProductInterface $salesProduct) => in_array((int) $salesProduct->getPPLId(), $this->supportedProducts)
+                )
+            ),
             $productLists
         );
     }

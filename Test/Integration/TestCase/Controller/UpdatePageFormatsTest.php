@@ -84,9 +84,7 @@ class UpdatePageFormatsTest extends AbstractBackendController
         $this->_objectManager->addSharedInstance($serviceFactory, InternetmarkeTestFactory::class);
 
         $pageFormatIds = array_map(
-            function (PageFormatInterface $pageFormat) {
-                return $pageFormat->getId();
-            },
+            fn(PageFormatInterface $pageFormat) => $pageFormat->getId(),
             $apiPageFormats
         );
 

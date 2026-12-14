@@ -73,12 +73,10 @@ B64;
         $pdf = self::getLabelPdf();
 
         $vouchers = array_map(
-            static function (string $voucherId) {
-                return SdkModelFactory::create(Voucher::class, [
-                    'voucherId' => $voucherId,
-                    'trackId' => $voucherId,
-                ]);
-            },
+            static fn(string $voucherId) => SdkModelFactory::create(Voucher::class, [
+                'voucherId' => $voucherId,
+                'trackId' => $voucherId,
+            ]),
             $voucherIds
         );
 
