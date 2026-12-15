@@ -19,7 +19,7 @@ use Psr\Log\LoggerInterface;
 
 class InternetmarkeServiceFactory implements InternetmarkeServiceFactoryInterface
 {
-    private const string API_CLIENT_ID = 'pJDOxtJt03guK5eXKYcZt9Ez1bPi2Xvm';
+    public const string API_CLIENT_ID = 'pJDOxtJt03guK5eXKYcZt9Ez1bPi2Xvm';
     private const string API_CLIENT_SECRET = '3PaF8IKl2HqMlirE';
 
     private ?ServiceFactoryInterface $sdkFactory = null;

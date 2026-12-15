@@ -14,8 +14,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
+- Load the product lists from the Deutsche Post Products API instead of the ProdWS SOAP web service.
+- A product list update that returns no supported product keeps the stored product lists.
+- Require `deutschepost/sdk-api-internetmarke-products` instead of `deutschepost/sdk-api-prodws`.
 - Lufox Digital GmbH is named as author and support contact. The module configuration links the support portal at
   https://dhl.support.lufox.de/ and the email address dhl.support@lufox.de.
+
+### Removed
+
+- The tables `deutschepost_product_basic`, `deutschepost_product_additional` and
+  `deutschepost_product_sales_additional` and the column `deutschepost_product_sales.basic_product_id`.
+  Their data came from ProdWS, the Products API does not provide it, and nothing reads it.
 
 ### Fixed
 

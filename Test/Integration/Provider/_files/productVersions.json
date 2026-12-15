@@ -1,0 +1,4753 @@
+{
+  "salesProducts": [
+    {
+      "productid": 13132,
+      "version": 10,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10162",
+          "extProductname": "Brief Kilotarif international ohne USt + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.58
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 13133,
+      "version": 9,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10166",
+          "extProductname": "Brief Kilotarif international ohne USt.",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.88
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1449,
+      "version": 11,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10051",
+          "extProductname": "Großbrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.3
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1563,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11056",
+          "extProductname": "Großbrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1477,
+      "version": 10,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10071",
+          "extProductname": "Maxibrief Intern. bis 1.000g GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.5
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1571,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11076",
+          "extProductname": "Maxibrief Intern. bis 1.000g GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 10.2
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1487,
+      "version": 11,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10091",
+          "extProductname": "Maxibrief Intern. bis 2.000g GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 17.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "1001",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1599,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11096",
+          "extProductname": "Maxibrief Intern. bis 2.000g GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 20.7
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "1001",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 659,
+      "version": 12,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10001",
+          "extProductname": "Standardbrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.25
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1527,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11006",
+          "extProductname": "Standardbrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1439,
+      "version": 12,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10011",
+          "extProductname": "Kompaktbrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1555,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11016",
+          "extProductname": "Kompaktbrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.5
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1517,
+      "version": 12,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "10201",
+          "extProductname": "Postkarte Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.25
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1603,
+      "version": 15,
+      "transport": "international",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11202",
+          "extProductname": "Postkarte Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 407,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1002",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.3
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 412,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1007",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.6
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 413,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1008",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 221,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1",
+          "extProductname": "Standardbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 488,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1052",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.3
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 535,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1057",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.6
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 536,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1058",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 256,
+      "version": 10,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "51",
+          "extProductname": "Postkarte",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 416,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1012",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.45
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 466,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1017",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.75
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 467,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1018",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 228,
+      "version": 10,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "11",
+          "extProductname": "Kompaktbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.1
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 470,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1022",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.15
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 472,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1027",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.45
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 473,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1028",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.65
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 235,
+      "version": 10,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "21",
+          "extProductname": "Großbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 476,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1032",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.25
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 478,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1037",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.55
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 479,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1038",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.75
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 242,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "31",
+          "extProductname": "Maxibrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 2.9
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 482,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1042",
+          "extProductname": "Maxibrief Integral + Zusatzentgelt MBf + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.45
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "300",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "150",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 484,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1047",
+          "extProductname": "Maxibrief Integral + Zusatzentgelt MBf + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.75
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "600",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "300",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "150",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 485,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "1048",
+          "extProductname": "Maxibrief Integral + Zusatzentgelt MBf + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 9.95
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "300",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "150",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "600",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 249,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 57,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "41",
+          "extProductname": "Maxibrief bis 2000 g + Zusatzentgelt MBf",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.1
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "150",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "300",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "600",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14099,
+      "version": 10,
+      "transport": "national",
+      "startDate": "2025-07-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 58,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "290",
+          "extProductname": "Warensendung",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 2.7
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14744,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2025-07-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 58,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "331",
+          "extProductname": "Warensendung 2.000 + Gewichtszuschlag",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.55
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "1001",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15024,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "347",
+          "extProductname": "Dialogpost Karte Internetmarke",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.36
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15025,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "348",
+          "extProductname": "Dialogpost Standard Internetmarke bis 20g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.38
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15026,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "349",
+          "extProductname": "Dialogpost Standard Internetmarke 21 - 50g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.42
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "21",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15027,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "350",
+          "extProductname": "Dialogpost Groß Internetmarke bis 50g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.54
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15028,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "351",
+          "extProductname": "Dialogpost Groß Internetmarke 51 - 100g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.67
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "51",
+              "finalValueChar": "100",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15029,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "352",
+          "extProductname": "Dialogpost Groß Internetmarke 101 - 250g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.82
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "101",
+              "finalValueChar": "250",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15030,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "353",
+          "extProductname": "Dialogpost Groß Internetmarke 251 - 500g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.94
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "251",
+              "finalValueChar": "500",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15031,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "354",
+          "extProductname": "Dialogpost Groß Internetmarke 501 - 1000g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.11
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "501",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 351,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "pplVersionMin": 59,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "401",
+          "extProductname": "Streifbandzeitung bis 50 g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.07
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14630,
+      "version": 2,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "endDate": "2026-12-31T23:59:59",
+      "pplVersionMin": 59,
+      "pplVersionMax": 60,
+      "identifier": [
+        {
+          "extProductid": "407",
+          "extProductname": "Streifbandzeitung 51 g bis 500 g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.73
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "51",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 355,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2026-01-01T00:00:00",
+      "pplVersionMin": 59,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "405",
+          "extProductname": "Streifbandzeitung 501 g bis 1000 g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 2.86
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "501",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14630,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "407",
+          "extProductname": "Streifbandzeitung 51 g bis 500 g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.9
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "51",
+              "finalValueChar": "500",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14099,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "290",
+          "extProductname": "Warensendung",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.1
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 14744,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "331",
+          "extProductname": "Warensendung 2.000 + Gewichtszuschlag",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "1001",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15024,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "347",
+          "extProductname": "Dialogpost Karte Internetmarke",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.38
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15025,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "348",
+          "extProductname": "Dialogpost Standard Internetmarke bis 20g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.39
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15026,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "349",
+          "extProductname": "Dialogpost Standard Internetmarke 21 - 50g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.44
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "150",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "21",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15027,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "350",
+          "extProductname": "Dialogpost Groß Internetmarke bis 50g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.56
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15028,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "351",
+          "extProductname": "Dialogpost Groß Internetmarke 51 - 100g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.69
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "51",
+              "finalValueChar": "100",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15029,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "352",
+          "extProductname": "Dialogpost Groß Internetmarke 101 - 250g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.84
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "101",
+              "finalValueChar": "250",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15030,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "353",
+          "extProductname": "Dialogpost Groß Internetmarke 251 - 500g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 0.96
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "251",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 15031,
+      "version": 3,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "354",
+          "extProductname": "Dialogpost Groß Internetmarke 501 - 1000g",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.15
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "501",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1449,
+      "version": 12,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "10051",
+          "extProductname": "Midibrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "381",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1563,
+      "version": 16,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11056",
+          "extProductname": "Midibrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.75
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "500",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "381",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1477,
+      "version": 11,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "10071",
+          "extProductname": "Großbrief Intern. bis 1.000g GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "381",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1571,
+      "version": 16,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11076",
+          "extProductname": "Großbrief Intern. bis 1.000g GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 10.75
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "381",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1527,
+      "version": 16,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11006",
+          "extProductname": "Standardbrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.4
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1555,
+      "version": 16,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11016",
+          "extProductname": "Kompaktbrief Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.05
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1603,
+      "version": 16,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11202",
+          "extProductname": "Postkarte Intern. GK Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.4
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1517,
+      "version": 13,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "10201",
+          "extProductname": "Postkarte Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.45
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 659,
+      "version": 13,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "10001",
+          "extProductname": "Standardbrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.45
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 1439,
+      "version": 13,
+      "transport": "international",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "10011",
+          "extProductname": "Kompaktbrief Intern. GK",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 2.1
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 221,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1",
+          "extProductname": "Standardbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.15
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 407,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1002",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.5
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 412,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1007",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 413,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1008",
+          "extProductname": "Standardbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "5",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "20",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 256,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "51",
+          "extProductname": "Postkarte",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.15
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 488,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1052",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.5
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 535,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1057",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.8
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 536,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1058",
+          "extProductname": "Postkarte Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "2",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "90",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "140",
+              "finalValueChar": "235",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 228,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "11",
+          "extProductname": "Kompaktbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 1.25
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 416,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1012",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.6
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 466,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1017",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 3.9
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 467,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1018",
+          "extProductname": "Kompaktbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 6.1
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "125",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "10",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "235",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "50",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 235,
+      "version": 11,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "21",
+          "extProductname": "Großbrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 2.35
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 470,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1022",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 4.7
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 472,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1027",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 473,
+      "version": 12,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1028",
+          "extProductname": "Großbrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.2
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "250",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "1000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "353",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 242,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "31",
+          "extProductname": "Maxibrief",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 5.0
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "381",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 476,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1032",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN EINWURF",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.35
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "381",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 478,
+      "version": 14,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1037",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 7.65
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "381",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "productid": 479,
+      "version": 13,
+      "transport": "national",
+      "startDate": "2027-01-01T00:00:00",
+      "pplVersionMin": 61,
+      "pplVersionMax": 61,
+      "identifier": [
+        {
+          "extProductid": "1038",
+          "extProductname": "Maxibrief Integral + EINSCHREIBEN + RÜCKSCHEIN",
+          "extIdSource": "PPL"
+        }
+      ],
+      "prices": [
+        {
+          "currency": "EUR",
+          "grosspriceCommercial": 9.85
+        }
+      ],
+      "groupedProperties": [
+        {
+          "name": "DIMENSION",
+          "properties": [
+            {
+              "name": "HOEHE",
+              "initValueChar": "0",
+              "finalValueChar": "30",
+              "unit": "mm"
+            },
+            {
+              "name": "BREITE",
+              "initValueChar": "70",
+              "finalValueChar": "305",
+              "unit": "mm"
+            },
+            {
+              "name": "GEWICHT",
+              "initValueChar": "0",
+              "finalValueChar": "2000",
+              "unit": "g"
+            },
+            {
+              "name": "LAENGE",
+              "initValueChar": "100",
+              "finalValueChar": "381",
+              "unit": "mm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

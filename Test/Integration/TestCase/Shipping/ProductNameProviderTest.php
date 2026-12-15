@@ -8,16 +8,13 @@ declare(strict_types=1);
 
 namespace DeutschePost\Internetmarke\Test\Integration\TestCase\Shipping;
 
+use DeutschePost\Internetmarke\Model\ProductList\ProductList;
 use DeutschePost\Internetmarke\Model\ProductList\SalesProductCollectionLoader;
 use DeutschePost\Internetmarke\Model\ResourceModel\ProductList\SaveHandler;
 use DeutschePost\Internetmarke\Model\Shipping\ProductNameProvider;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\BasicProduct;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\ProductAddition;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\SalesProduct;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\SalesProductComponents;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\SalesProductList;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\Value;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\ValueRange;
+use DeutschePost\Sdk\InternetmarkeProducts\Model\SalesProduct;
+use DeutschePost\Sdk\InternetmarkeProducts\Model\Value;
+use DeutschePost\Sdk\InternetmarkeProducts\Model\ValueRange;
 use Dhl\Paket\Api\ShipmentDateInterface;
 use Magento\Framework\Exception\LocalizedException;
 use Magento\Framework\Phrase;
@@ -37,69 +34,40 @@ use PHPUnit\Framework\TestCase;
 class ProductNameProviderTest extends TestCase
 {
     /**
-     * ProdWS delivers the validity in German time: PPL 60 until 31.12.2026 23:59:59 +01:00, PPL 61 from
+     * The Products API delivers the validity in German time: PPL 60 until 31.12.2026 23:59:59 +01:00, PPL 61 from
      * 01.01.2027 00:00:00 +01:00.
      *
      * @param array<string, string> $names product name by PPL ID
      */
-    private function createProductList(int $listId, string $validFrom, ?string $validTo, array $names): SalesProductList
+    private function createProductList(int $listId, string $validFrom, ?string $validTo, array $names): ProductList
     {
-        $price = new Value('EUR', 3.8);
-        $length = new ValueRange('mm', 140.0, 381.0);
-        $width = new ValueRange('mm', 90.0, 305.0);
-        $height = new ValueRange('mm', 0.0, 20.0);
-        $weight = new ValueRange('g', 0.0, 500.0);
-        $from = new \DateTime($validFrom);
-        $to = $validTo ? new \DateTime($validTo) : null;
+        $from = new \DateTimeImmutable($validFrom);
+        $to = $validTo ? new \DateTimeImmutable($validTo) : null;
 
         $salesProducts = [];
         $position = 0;
         foreach ($names as $pplId => $name) {
-            // product IDs are SMALLINT: list ID, position, kind
+            // product IDs are SMALLINT: list ID, position
             $position++;
-            $basicProduct = new BasicProduct(
-                "{$listId}{$position}1",
-                $name,
-                1,
-                'international',
-                $price,
-                $length,
-                $width,
-                $height,
-                $weight,
-                $from,
-                $to
-            );
-
             $salesProducts[] = new SalesProduct(
-                "{$listId}{$position}2",
+                "{$listId}{$position}",
                 $name,
                 1,
                 (string) $pplId,
                 'international',
-                $price,
-                $length,
-                $width,
-                $height,
-                $weight,
-                new SalesProductComponents(
-                    $basicProduct,
-                    [
-                        new ProductAddition(
-                            "{$listId}{$position}3",
-                            'Einschreiben',
-                            1,
-                            'international',
-                            $price,
-                            $from,
-                            $to
-                        ),
-                    ]
-                )
+                new Value(3.8, 'EUR'),
+                new ValueRange(140.0, 381.0, 'mm'),
+                new ValueRange(90.0, 305.0, 'mm'),
+                new ValueRange(0.0, 20.0, 'mm'),
+                new ValueRange(0.0, 500.0, 'g'),
+                $from,
+                $to,
+                $listId,
+                $listId
             );
         }
 
-        return new SalesProductList($listId, $from, $to, $salesProducts);
+        return new ProductList($listId, $from, $to, $salesProducts);
     }
 
     /**
