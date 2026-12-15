@@ -8,9 +8,7 @@ declare(strict_types=1);
 
 namespace DeutschePost\Internetmarke\Model\ProductList;
 
-use DeutschePost\Sdk\ProdWS\Api\Data\SalesProductInterface;
-use DeutschePost\Sdk\ProdWS\Api\Data\SalesProductListInterface;
-use DeutschePost\Sdk\ProdWS\Service\ProductInformationService\SalesProductList;
+use DeutschePost\Sdk\InternetmarkeProducts\Api\Data\SalesProductInterface;
 
 /**
  * Filter shipping products.
@@ -38,13 +36,13 @@ class ProductFilter
     ];
 
     /**
-     * @param SalesProductListInterface[] $productLists
-     * @return SalesProductListInterface[]
+     * @param ProductList[] $productLists
+     * @return ProductList[]
      */
     public function filter(array $productLists): array
     {
         return array_map(
-            fn(SalesProductListInterface $productList) => new SalesProductList(
+            fn(ProductList $productList) => new ProductList(
                 $productList->getId(),
                 $productList->getValidFrom(),
                 $productList->getValidTo(),

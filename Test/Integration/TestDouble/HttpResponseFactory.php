@@ -65,6 +65,18 @@ class HttpResponseFactory
         return self::fromFixture(self::FIXTURE_BASE . '/catalog/publicCatalogSuccess.json');
     }
 
+    /**
+     * @param array<string, mixed> $body
+     */
+    public static function fromJson(array $body, int $statusCode = 200): ResponseInterface
+    {
+        return new Response(
+            $statusCode,
+            ['Content-Type' => 'application/json'],
+            (string) json_encode($body),
+        );
+    }
+
     public static function fromFixture(string $path): ResponseInterface
     {
         return new Response(
