@@ -23,6 +23,8 @@ Logging,Logging
 "Page formats were successfully updated.","Page formats were successfully updated."
 Password,Password
 "Please complete your account settings (wallet credentials) to proceed.","Please complete your account settings (wallet credentials) to proceed."
+"Please select a page format in the module configuration.","Please select a page format in the module configuration."
+"Please select a page format.","Please select a page format."
 "Please update page formats in the module configuration.","Please update page formats in the module configuration."
 "Please update page formats.","Please update page formats."
 "Please update shipping products in the module configuration.","Please update shipping products in the module configuration."

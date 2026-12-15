@@ -12,6 +12,8 @@ use DeutschePost\Internetmarke\Api\Data\PageFormatInterface;
 use DeutschePost\Internetmarke\Model\Config\ModuleConfig;
 use DeutschePost\Internetmarke\Model\Pipeline\CreateShipments\ArtifactsContainer;
 use DeutschePost\Internetmarke\Model\Pipeline\CreateShipments\Stage\MapRequestStage;
+use DeutschePost\Internetmarke\Model\ResourceModel\PageFormat\PageFormatCollection;
+use DeutschePost\Internetmarke\Model\ResourceModel\PageFormat\PageFormatCollectionFactory;
 use DeutschePost\Internetmarke\Model\ProductList\SalesProductCollectionLoader;
 use DeutschePost\Internetmarke\Model\ResourceModel\ProductList\SalesProductCollection;
 use Dhl\Paket\Model\ShipmentDate\ShipmentDate;
@@ -107,9 +109,15 @@ class MapRequestStageTest extends TestCase
      * Build a MapRequestStage with mocked dependencies.
      *
      * @param int[] $productPrices PPL ID => price
+     * @param bool $pageFormatSelected whether the configured page format resolves to a stored page format
+     * @param int $availablePageFormats number of stored page formats
      */
-    private function createMapRequestStage(array $productPrices, array $packages): MapRequestStage
-    {
+    private function createMapRequestStage(
+        array $productPrices,
+        array $packages,
+        bool $pageFormatSelected = true,
+        int $availablePageFormats = 1
+    ): MapRequestStage {
         $shipper = $this->createShipper();
         $recipient = $this->createRecipient();
 
@@ -159,7 +167,12 @@ class MapRequestStageTest extends TestCase
         $shipmentDate->method('getDate')->willReturn(new \DateTime());
 
         $config = $this->createStub(ModuleConfig::class);
-        $config->method('getPageFormat')->willReturn($this->createPageFormat());
+        $config->method('getPageFormat')->willReturn($pageFormatSelected ? $this->createPageFormat() : null);
+
+        $pageFormatCollection = $this->createStub(PageFormatCollection::class);
+        $pageFormatCollection->method('getSize')->willReturn($availablePageFormats);
+        $pageFormatCollectionFactory = $this->createStub(PageFormatCollectionFactory::class);
+        $pageFormatCollectionFactory->method('create')->willReturn($pageFormatCollection);
 
         $country = $this->createStub(CountryCodeConverterInterface::class);
         $country->method('convert')->willReturnArgument(0);
@@ -170,6 +183,7 @@ class MapRequestStageTest extends TestCase
             $config,
             $requestExtractorFactory,
             $country,
+            $pageFormatCollectionFactory,
         );
     }
 
@@ -259,5 +273,41 @@ class MapRequestStageTest extends TestCase
         // are created, so `$positions` is empty and no OrderRequest is created.
         // This test passes even with the bug — it serves as a control case.
         self::assertEmpty($container->getApiRequests());
+    }
+
+    /**
+     * @return mixed[]
+     */
+    public static function missingPageFormatProvider(): array
+    {
+        return [
+            'no page formats stored' => [0, 'Please update page formats in the module configuration.'],
+            'page formats stored, none selected' => [110, 'Please select a page format in the module configuration.'],
+        ];
+    }
+
+    /**
+     * Without a usable page format, the error names what the merchant has to do:
+     * update the page formats if none are stored, select one otherwise.
+     */
+    #[\PHPUnit\Framework\Attributes\Test]
+    #[\PHPUnit\Framework\Attributes\DataProvider('missingPageFormatProvider')]
+    public function missingPageFormatNamesTheMissingStep(int $availablePageFormats, string $expectedMessage): void
+    {
+        $stage = $this->createMapRequestStage(
+            [self::VALID_PRODUCT_CODE => self::PRODUCT_PRICE],
+            [1 => $this->createPackage(self::VALID_PRODUCT_CODE)],
+            false,
+            $availablePageFormats
+        );
+
+        $container = new ArtifactsContainer();
+        $container->setStoreId(1);
+
+        $remainingRequests = $stage->execute([self::REQUEST_INDEX => $this->createShipmentRequest()], $container);
+
+        self::assertEmpty($remainingRequests);
+        self::assertEmpty($container->getApiRequests());
+        self::assertSame($expectedMessage, $container->getErrors()[self::REQUEST_INDEX]['message']);
     }
 }

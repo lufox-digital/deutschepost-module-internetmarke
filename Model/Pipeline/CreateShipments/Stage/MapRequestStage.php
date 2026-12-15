@@ -11,6 +11,7 @@ namespace DeutschePost\Internetmarke\Model\Pipeline\CreateShipments\Stage;
 use DeutschePost\Internetmarke\Model\Config\ModuleConfig;
 use DeutschePost\Internetmarke\Model\Pipeline\CreateShipments\ArtifactsContainer;
 use DeutschePost\Internetmarke\Model\ProductList\SalesProductCollectionLoader;
+use DeutschePost\Internetmarke\Model\ResourceModel\PageFormat\PageFormatCollectionFactory;
 use DeutschePost\Sdk\Internetmarke\Api\ShoppingCartPositionBuilderInterface;
 use DeutschePost\Sdk\Internetmarke\Api\VoucherLayout;
 use DeutschePost\Sdk\Internetmarke\Model\OrderRequest;
@@ -51,18 +52,25 @@ class MapRequestStage implements CreateShipmentsStageInterface
      */
     private $country;
 
+    /**
+     * @var PageFormatCollectionFactory
+     */
+    private $pageFormatCollectionFactory;
+
     public function __construct(
         ShipmentDate $shipmentDate,
         SalesProductCollectionLoader $productCollectionLoader,
         ModuleConfig $config,
         RequestExtractorInterfaceFactory $requestExtractorFactory,
-        CountryCodeConverterInterface $country
+        CountryCodeConverterInterface $country,
+        PageFormatCollectionFactory $pageFormatCollectionFactory
     ) {
         $this->shipmentDate = $shipmentDate;
         $this->productCollectionLoader = $productCollectionLoader;
         $this->config = $config;
         $this->requestExtractorFactory = $requestExtractorFactory;
         $this->country = $country;
+        $this->pageFormatCollectionFactory = $pageFormatCollectionFactory;
     }
 
     /**
@@ -122,11 +130,15 @@ class MapRequestStage implements CreateShipmentsStageInterface
         }
 
         if (!$pageFormat) {
+            $message = $this->pageFormatCollectionFactory->create()->getSize()
+                ? __('Please select a page format in the module configuration.')
+                : __('Please update page formats in the module configuration.');
+
             foreach ($requests as $requestIndex => $shipmentRequest) {
                 $artifactsContainer->addError(
                     $requestIndex,
                     $shipmentRequest->getOrderShipment(),
-                    (string) __('Please update page formats in the module configuration.')
+                    (string) $message
                 );
             }
 

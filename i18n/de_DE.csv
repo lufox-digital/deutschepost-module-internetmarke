@@ -23,6 +23,8 @@ Logging,Protokollierung
 "Page formats were successfully updated.","Druckformate wurden erfolgreich aktualisiert."
 Password,Passwort
 "Please complete your account settings (wallet credentials) to proceed.","Bitte vervollständigen Sie ihre Kontoeinstellungen (Zugangsdaten Portokosse), um fortzufahren."
+"Please select a page format in the module configuration.","Bitte wählen Sie in der Modulkonfiguration ein Druckformat aus."
+"Please select a page format.","Bitte wählen Sie ein Druckformat aus."
 "Please update page formats in the module configuration.","Bitte aktualisieren Sie die Druckformate in der Modulkonfiguration."
 "Please update page formats.","Bitte aktualisieren Sie die Druckformate."
 "Please update shipping products in the module configuration.","Bitte aktualisieren Sie die Versandprodukte in der Modulkonfiguration."
