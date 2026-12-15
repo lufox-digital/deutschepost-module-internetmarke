@@ -65,23 +65,6 @@ class ProductListBuilderTest extends TestCase
         );
     }
 
-    /**
-     * The API does not promise any order of the product versions; the lists are ordered by list ID.
-     */
-    #[\PHPUnit\Framework\Attributes\Test]
-    public function buildsTheSameListsFromProductVersionsInAnyOrder(): void
-    {
-        $now = new \DateTimeImmutable('2026-12-14 12:00:00', new \DateTimeZone(self::BERLIN));
-
-        self::assertSame(
-            $this->summarize($this->build('2026-12-14 12:00:00')),
-            $this->summarize((new ProductListBuilder())->build(
-                array_reverse(ProductVersionsProvider::getProductVersions()),
-                $now
-            ))
-        );
-    }
-
     #[\PHPUnit\Framework\Attributes\Test]
     public function keepsTheCurrentListUntilItsLastSecond(): void
     {

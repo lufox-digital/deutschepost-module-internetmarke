@@ -161,8 +161,8 @@ class ApiGatewayPlugin
      *
      * The array of cancel requests gets divided by availability of the
      * extension attribute ´dpdhl_order_id´. All cancel requests that have the
-     * extension attribute will go the the One Click For Refund API
-     * and others will go to the BCS API.
+     * extension attribute go to the Internetmarke refund API, the others
+     * to the DHL Parcel DE Shipping API.
      *
      * @param ApiGateway $subject
      * @param callable $proceed

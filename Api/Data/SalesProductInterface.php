@@ -16,7 +16,7 @@ interface SalesProductInterface
     public const PRICE = 'price';
 
     /**
-     * Obtain ID in the ProdWS system (an aggregation of multiple source systems).
+     * Obtain the Deutsche Post sales product ID (Products API, same ID as in ProdWS).
      *
      * @return int
      */

@@ -29,7 +29,7 @@
     </table>
 
     <table name="deutschepost_product_sales" resource="default" engine="innodb" comment="Deutsche Post Sales Product">
-        <column name="product_id" xsi:type="smallint" unsigned="true" nullable="false" identity="false" comment="Sales Product ProdWS ID"/>
+        <column name="product_id" xsi:type="smallint" unsigned="true" nullable="false" identity="false" comment="Sales Product ID"/>
         <column name="product_list_id" xsi:type="smallint" unsigned="true" nullable="false" identity="false" comment="Product List Reference"/>
         <column name="ppl_id" xsi:type="int" unsigned="true" nullable="false" identity="false" comment="Sales Product PPL ID"/>
         <column name="version" xsi:type="smallint" unsigned="true" nullable="false" identity="false" comment="Sales Product Version"/>
