@@ -5,32 +5,30 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## 3.0.0
+
+Product lists from the Deutsche Post Products API
 
 ### Added
 
-- Offer the Deutsche Post products Warensendung 2.000, Großbrief Integral + Einschreiben + Rückschein and
-  Maxibrief Integral + Einschreiben + Rückschein.
+- Products Warensendung 2.000, Großbrief Integral + Einschreiben + Rückschein and Maxibrief Integral + Einschreiben
+  + Rückschein.
 
 ### Changed
 
-- Load the product lists from the Deutsche Post Products API instead of the ProdWS SOAP web service.
-- A product list update that returns no supported product keeps the stored product lists.
-- Require `deutschepost/sdk-api-internetmarke-products` instead of `deutschepost/sdk-api-prodws`.
-- Lufox Digital GmbH is named as author and support contact. The module configuration links the support portal at
-  https://dhl.support.lufox.de/ and the email address dhl.support@lufox.de.
+- Product lists are loaded from the Deutsche Post Products API instead of the ProdWS SOAP web service.
+- A product list update without any supported product keeps the stored product lists.
+- The support links in the module configuration point to https://dhl.support.lufox.de/ and dhl.support@lufox.de.
 
 ### Removed
 
-- The tables `deutschepost_product_basic`, `deutschepost_product_additional` and
-  `deutschepost_product_sales_additional` and the column `deutschepost_product_sales.basic_product_id`.
-  Their data came from ProdWS, the Products API does not provide it, and nothing reads it.
+- Tables `deutschepost_product_basic`, `deutschepost_product_additional` and `deutschepost_product_sales_additional`
+  and the column `deutschepost_product_sales.basic_product_id`, which held ProdWS data the module no longer uses.
 
 ### Fixed
 
-- The track title now names the purchased product when a label is created after the cut-off time on the
-  last day of a product list. With the product list valid from 01.01.2027, Deutsche Post reuses product IDs
-  for other products, so such labels from 31.12.2026 would show the name from the previous list.
+- Labels created after the cut-off time on the last day of a product list name the purchased product in the track title.
+- API credentials are kept out of exceptions and logs.
 
 ## 2.9.2
 

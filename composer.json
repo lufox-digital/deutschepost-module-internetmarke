@@ -1,6 +1,6 @@
 {
     "name": "deutschepost/module-internetmarke",
-    "version": "2.9.2",
+    "version": "3.0.0",
     "type": "magento2-module",
     "description": "INTERNETMARKE shipping product capabilities for the DHL Paket carrier module",
     "license": "OSL-3.0",
@@ -25,7 +25,7 @@
         "dhl/module-shipping-core": "^2.5.0",
         "dhl/module-carrier-paket": "^3.4.0",
         "dhl/module-unified-tracking": "^2.3.0",
-        "deutschepost/sdk-api-internetmarke": "^1.0.0",
+        "deutschepost/sdk-api-internetmarke": "^1.1.0",
         "deutschepost/sdk-api-internetmarke-products": "^1.0.0",
         "magento/framework": "^103.0.8",
         "magento/module-backend": "^102.0.8",
